@@ -1,0 +1,8 @@
+{
+  "cloneId": "clone_lynk_founder_v3",
+  "voiceModel": "minds-voice-alpha",
+  "videoUrl": "https://cdn.mindsai.demo/clone/lynk-founder-demo.mp4",
+  "audioUrl": "https://cdn.mindsai.demo/clone/lynk-founder-demo.mp3",
+  "durationSec": 62,
+  "renderMs": 18420
+}

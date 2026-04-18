@@ -1,0 +1,35 @@
+{
+  "url": "https://example.com",
+  "title": "Lynk — Run GTM experiments like code",
+  "meta": {
+    "description": "Lynk is a no-code GTM experimentation platform for B2B revenue teams. Ship new outbound plays in hours, not weeks.",
+    "ogImage": "https://example.com/og.png"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "heading": "Ship GTM experiments in hours, not weeks",
+      "subheading": "The experimentation layer for revenue teams at Series B+ SaaS companies.",
+      "ctas": ["Book a demo", "See pricing"]
+    },
+    {
+      "path": "/customers",
+      "snippets": [
+        "Ramp cut outbound iteration cycle from 3 weeks to 2 days.",
+        "Clay ships 40% more revenue experiments per quarter.",
+        "Vanta doubled SDR reply rate on Tier-1 accounts.",
+        "Apollo moved 11% of AE time from reporting to selling."
+      ]
+    }
+  ],
+  "signals": {
+    "integrations": ["Salesforce", "HubSpot", "Slack", "Snowflake", "Segment"],
+    "pricingHint": "Enterprise · annual contract",
+    "hiringTitles": [
+      "RevOps Lead",
+      "Director of Growth Engineering",
+      "Head of Outbound"
+    ],
+    "techStack": ["Segment", "BigQuery", "dbt", "Census"]
+  }
+}

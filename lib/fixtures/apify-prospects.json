@@ -1,0 +1,137 @@
+[
+  {
+    "id": "p1",
+    "name": "Maya Chen",
+    "title": "VP of Revenue Operations",
+    "company": "Ramp",
+    "companyDomain": "ramp.com",
+    "linkedinUrl": "https://linkedin.com/in/maya-chen-revops",
+    "bio": "Building the RevOps function at Ramp. Previously Stripe, Snowflake. Big believer in outbound as code."
+  },
+  {
+    "id": "p2",
+    "name": "Devon Patel",
+    "title": "Director of Growth Engineering",
+    "company": "Clay",
+    "companyDomain": "clay.com",
+    "linkedinUrl": "https://linkedin.com/in/devon-patel-growtheng",
+    "bio": "Growth engineering @ Clay. Shipping experimentation infra that marketing can touch directly."
+  },
+  {
+    "id": "p3",
+    "name": "Priya Natarajan",
+    "title": "Head of Outbound",
+    "company": "Vanta",
+    "companyDomain": "vanta.com",
+    "linkedinUrl": "https://linkedin.com/in/priya-natarajan",
+    "bio": "Outbound @ Vanta. Obsessed with reply rate on Tier-1 accounts. Ex-Gong, ex-Outreach."
+  },
+  {
+    "id": "p4",
+    "name": "Sam Okafor",
+    "title": "Sr. Director, Revenue Strategy",
+    "company": "Apollo",
+    "companyDomain": "apollo.io",
+    "linkedinUrl": "https://linkedin.com/in/sam-okafor",
+    "bio": "Revenue strategy at Apollo. Previously ran RevOps at SalesLoft."
+  },
+  {
+    "id": "p5",
+    "name": "Lena Sorkin",
+    "title": "VP GTM Engineering",
+    "company": "Harvey",
+    "companyDomain": "harvey.ai",
+    "linkedinUrl": "https://linkedin.com/in/lena-sorkin",
+    "bio": "Legal AI. Building GTM engineering from scratch. Hiring 2 growth engineers this quarter."
+  },
+  {
+    "id": "p6",
+    "name": "Kai Reyes",
+    "title": "Director of Marketing Ops",
+    "company": "Jasper",
+    "companyDomain": "jasper.ai",
+    "linkedinUrl": "https://linkedin.com/in/kai-reyes-marops",
+    "bio": "Marketing ops @ Jasper. Segment + dbt + Census. Always looking for the next leverage play."
+  },
+  {
+    "id": "p7",
+    "name": "Noor Haidari",
+    "title": "Head of SDRs",
+    "company": "Writer",
+    "companyDomain": "writer.com",
+    "linkedinUrl": "https://linkedin.com/in/noor-haidari",
+    "bio": "Leads a 20-person SDR team at Writer. Ramp-time obsessed."
+  },
+  {
+    "id": "p8",
+    "name": "Arjun Desai",
+    "title": "VP Revenue Operations",
+    "company": "Runway",
+    "companyDomain": "runwayml.com",
+    "linkedinUrl": "https://linkedin.com/in/arjun-desai-revops",
+    "bio": "RevOps + BI @ Runway. Previously Dropbox, Figma."
+  },
+  {
+    "id": "p9",
+    "name": "Helena Brandt",
+    "title": "Chief of Staff, Revenue",
+    "company": "Notion",
+    "companyDomain": "notion.so",
+    "linkedinUrl": "https://linkedin.com/in/helena-brandt",
+    "bio": "CoS to CRO at Notion. Own GTM planning. Ex-BCG."
+  },
+  {
+    "id": "p10",
+    "name": "Tomás Delgado",
+    "title": "Director of Growth",
+    "company": "Retool",
+    "companyDomain": "retool.com",
+    "linkedinUrl": "https://linkedin.com/in/tomas-delgado",
+    "bio": "Growth lead @ Retool. PLG + outbound hybrid. Big PLG data nerd."
+  },
+  {
+    "id": "p11",
+    "name": "Rachel Wu",
+    "title": "Head of Revenue Operations",
+    "company": "Linear",
+    "companyDomain": "linear.app",
+    "linkedinUrl": "https://linkedin.com/in/rachel-wu-revops",
+    "bio": "RevOps lead @ Linear. Building the GTM OS from zero. Strong 'craft' bias."
+  },
+  {
+    "id": "p12",
+    "name": "Jordan Mackenzie",
+    "title": "VP Growth",
+    "company": "Vercel",
+    "companyDomain": "vercel.com",
+    "linkedinUrl": "https://linkedin.com/in/jordan-mackenzie",
+    "bio": "Growth @ Vercel. Mostly PLG but standing up enterprise outbound motion."
+  },
+  {
+    "id": "p13",
+    "name": "Serena Ige",
+    "title": "Director, Revenue Strategy",
+    "company": "Rippling",
+    "companyDomain": "rippling.com",
+    "linkedinUrl": "https://linkedin.com/in/serena-ige",
+    "bio": "Revenue strategy at Rippling. Ex-McKinsey. Enterprise outbound + rev strategy."
+  },
+  {
+    "id": "p14",
+    "name": "Marcus Hall",
+    "title": "Staff SE — Growth Engineering",
+    "company": "Stripe",
+    "companyDomain": "stripe.com",
+    "linkedinUrl": "https://linkedin.com/in/marcus-hall",
+    "bio": "Growth engineering at Stripe. Built the experimentation platform side of GTM."
+  },
+  {
+    "id": "p15",
+    "name": "Ivy Park",
+    "title": "Head of Demand Gen",
+    "company": "Pilot",
+    "companyDomain": "pilot.com",
+    "linkedinUrl": "https://linkedin.com/in/ivy-park-demandgen",
+    "bio": "Demand gen @ Pilot. Owns the paid + outbound interface. Ex-Rippling."
+  }
+]
